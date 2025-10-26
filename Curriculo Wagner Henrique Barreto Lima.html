@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wagner Henrique — Currículo</title>
+  <style>
+    :root{
+      --bg:#ffffff; --text:#111111; --muted:#666666; --panel:#f6f6f6; --accent:#222222;
+      --gap:18px; --maxw:900px;
+      --bar-bg:#e6e6e6; --bar-fill:#222222;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{background:var(--bg);color:var(--text);margin:24px;display:flex;justify-content:center}
+    .card{width:100%;max-width:var(--maxw);border-radius:10px;padding:22px;background:linear-gradient(180deg,#fff,#fbfbfb);box-shadow:0 6px 20px rgba(0,0,0,0.06);display:grid;grid-template-columns:1fr 1.6fr;gap:var(--gap)}
+    /* Header */
+    .name{font-size:22px;font-weight:700;letter-spacing:0.2px;margin-bottom:6px}
+    .contact{font-size:12px;color:var(--muted);line-height:1.5}
+
+    /* Left column */
+    .side{padding:8px 14px}
+    .section{margin-bottom:14px}
+    .section h3{font-size:12px;margin:0 0 8px 0;color:var(--accent);letter-spacing:0.6px}
+    .list{font-size:12px;color:var(--muted);line-height:1.4}
+    .skill{margin-bottom:8px}
+    .skill .label{font-size:11px;color:var(--muted);margin-bottom:6px}
+    .bar{background:var(--bar-bg);height:8px;border-radius:999px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:var(--bar-fill);border-radius:999px}
+
+    /* Right column */
+    .main{padding:8px 14px}
+    .profile{font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:12px}
+    .exp{margin-bottom:12px}
+    .exp .role{font-weight:700;font-size:13px}
+    .exp .period{font-size:11px;color:var(--muted);margin-bottom:6px}
+    .exp p{font-size:12px;color:var(--muted);margin:6px 0}
+
+    .objective{font-size:12px;color:var(--muted);line-height:1.4}
+
+    /* Small screens */
+    @media (max-width:800px){
+      .card{grid-template-columns:1fr;padding:16px}
+    }
+
+    /* Print-friendly */
+    @media print{
+      body{margin:0}
+      .card{box-shadow:none}
+    }
+
+    /* Subtle separators */
+    .sep{height:1px;background:#eee;margin:8px 0;border-radius:2px}
+
+    a{color:inherit;text-decoration:none}
+    a.link{color:var(--text);font-weight:600}
+  </style>
+</head>
+<body>
+  <article class="card" role="article" aria-label="Currículo de Wagner Henrique">
+    <aside class="side" aria-labelledby="contato">
+      <div class="name">WAGNER HENRIQUE BARRETO LIMA</div>
+      <div class="contact" id="contato">
+        Rua Azaleia Azul, 25B — Recanto das Rosas, Osasco – SP<br>
+        (11) 93376-3718 • (11) 96496-7889<br>
+        <a href="mailto:wagner_henriqueb@hotmail.com" class="link">wagner_henriqueb@hotmail.com</a><br>
+        <a href="https://github.com/WHenriqueBLima" target="_blank" rel="noopener" class="link">github.com/WHenriqueBLima</a>
+      </div>
+
+      <div class="sep" aria-hidden="true"></div>
+
+      <section class="section">
+        <h3>FORMACÃO</h3>
+        <div class="list">
+          • Análise e Desenvolvimento de Software — UNINTER (Cursando, início: 19/06/2025)<br>
+          • Bacharel em Ciências da Computação — UNIP (Não concluído, início: 02/2022)<br>
+          • Ensino Médio — ENCCEJA (01/2018)
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>CURSOS & HABILIDADES</h3>
+        <div class="list">
+          • Criação de Sites (UNIP)<br>
+          • Montagem e Manutenção de Computadores (SENAI)<br>
+          • Instalação e Manutenção de Redes (Exército Brasileiro)<br>
+          • Inglês Básico/Intermediário (Cultura Inglesa)<br>
+          • Informática Básica (Mega Byte)
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>COMPETÊNCIAS</h3>
+        <div class="list">
+          • Atendimento ao Cliente • Organização • Trabalho em Equipe<br>
+          • Manutenção de Equipamentos • Programação Web • Adaptação Rápida
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>HABILIDADES TÉCNICAS</h3>
+        <div class="skill">
+          <div class="label">HTML / CSS / JavaScript</div>
+          <div class="bar" aria-hidden="true"><i style="width:70%"></i></div>
+        </div>
+        <div class="skill">
+          <div class="label">Manutenção de Hardware / Redes</div>
+          <div class="bar" aria-hidden="true"><i style="width:78%"></i></div>
+        </div>
+        <div class="skill">
+          <div class="label">Suporte & Atendimento</div>
+          <div class="bar" aria-hidden="true"><i style="width:85%"></i></div>
+        </div>
+      </section>
+
+    </aside>
+
+    <main class="main">
+      <section>
+        <div class="profile" role="region" aria-label="Perfil profissional">
+          Profissional versátil com experiência em atendimento ao cliente, instalação de sistemas eletrônicos e manutenção de computadores e redes. Proativo, organizado e adaptável, com base sólida em tecnologia e programação web. Atualmente cursando Análise e Desenvolvimento de Software.
+        </div>
+      </section>
+
+      <section>
+        <h3>EXPERIÊNCIAS PROFISSIONAIS</h3>
+
+        <div class="exp" aria-label="Experiência Kopenhagen">
+          <div class="role">KOPENHAGEN — Atendente de Loja</div>
+          <div class="period">07/07/2023 — Atual</div>
+          <p>Atendimento ao cliente, barista, manutenção preventiva de ar-condicionado e organização da loja.</p>
+        </div>
+
+        <div class="exp" aria-label="Experiência Konecta">
+          <div class="role">KONECTA BRAZIL OUTSOURCING LTDA — Operador de Telemarketing</div>
+          <div class="period">12/05/2022 — 25/06/2022</div>
+          <p>Atendimento e vendas de passagens aéreas; resolução de erros e suporte ao consumidor.</p>
+        </div>
+
+        <div class="exp" aria-label="Experiência Banker">
+          <div class="role">BANKER SISTEMAS DE SEGURANÇA E TECNOLOGIA LTDA — Instalador</div>
+          <div class="period">12/05/2022 — 25/06/2022</div>
+          <p>Instalação e manutenção de sistemas de segurança eletrônica.</p>
+        </div>
+
+        <div class="exp" aria-label="Experiência Exército">
+          <div class="role">EXÉRCITO BRASILEIRO (P.E) — Praça / Área de Inteligência</div>
+          <div class="period">01/03/2016 — 01/03/2017</div>
+          <p>Segurança patrimonial; manutenção de computadores e rede; pedidos de peças; organização técnica.</p>
+        </div>
+
+        <div class="exp" aria-label="Experiência Heleno">
+          <div class="role">HELENO & FONSECA — Auxiliar de Almoxarife e Escritório</div>
+          <div class="period">16/01/2012 — 20/05/2013</div>
+          <p>Controle de estoque, pedidos, recebimentos e envio; verificação e correção de notas; impressão e organização de documentos.</p>
+        </div>
+
+      </section>
+
+      <div class="sep" aria-hidden="true"></div>
+
+      <section>
+        <h3>OBJETIVO</h3>
+        <div class="objective">Atuar na área de tecnologia da informação, com foco em suporte técnico, desenvolvimento web ou infraestrutura de TI, contribuindo para o crescimento da empresa e aprimorando minhas competências técnicas e interpessoais.</div>
+      </section>
+
+    </main>
+  </article>
+
+  <script>
+    // Pequena melhoria interativa: ao clicar em qualquer barra, mostra percentual
+    document.querySelectorAll('.skill .bar').forEach(bar => {
+      bar.addEventListener('click', ()=>{
+        const w = getComputedStyle(bar.firstElementChild).width;
+        const total = bar.clientWidth;
+        const pct = Math.round((parseFloat(w)/total)*100);
+        alert('Nível estimado: ' + pct + '%');
+      })
+    })
+  </script>
+</body>
+</html>
